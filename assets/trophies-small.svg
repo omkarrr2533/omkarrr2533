@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="500" height="404" viewBox="0 0 500 404" role="img" aria-labelledby="totals" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle">
-  <title id="totals">Merged PRs 89, External merges 33, PRs reviewed 5, CityBus stars 109</title>
+  <title id="totals">Merged PRs 90, External merges 33, PRs reviewed 5, CityBus stars 109</title>
   <g transform="translate(0 0)">
     <defs>
       <linearGradient id="gold0" x1="0" y1="0" x2=".85" y2="1">
@@ -26,7 +26,7 @@
       <rect x="-23" y="36" width="46" height="7" rx="2.5" fill="#df8c26"/>
       <g transform="translate(0 -6) scale(.84)" stroke="#0b2331" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.3" fill="none"><path d="M-7 -8V0Q-7 7 0 7H6M6 -6V7"/><circle cx="-7" cy="-8" r="3"/><circle cx="6" cy="-7" r="3"/><circle cx="6" cy="7" r="3"/></g>
     </g>
-    <text x="125" y="142" fill="#f7fbff" font-weight="700" font-size="40">89</text>
+    <text x="125" y="142" fill="#f7fbff" font-weight="700" font-size="40">90</text>
     <text x="125" y="174" font-size="21" font-weight="600" fill="#ffdd8a">Merged PRs</text>
   </g>
   <g transform="translate(250 0)">
