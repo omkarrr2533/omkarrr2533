@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 246" width="1080" height="246" role="img" aria-labelledby="name desc">
+  <title id="name">Om Shripad Kapale · Backend developer</title>
+  <desc id="desc">A transit diagram connects ecological modelling at PEcAn, the APIx airfare index and CityBus Tracker.</desc>
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".3">
+      <stop stop-color="#091a29"/><stop offset=".65" stop-color="#0b2331"/><stop offset="1" stop-color="#0e303d"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#9adace" opacity=".18"/>
+    </pattern>
+    <linearGradient id="fade">
+      <stop offset=".36" stop-color="#000"/><stop offset=".64" stop-color="#fff"/>
+    </linearGradient>
+    <mask id="right"><rect width="1080" height="246" fill="url(#fade)"/></mask>
+    <clipPath id="frame"><rect width="1080" height="246" rx="23"/></clipPath>
+    <style>
+      text{font-family:'Segoe UI',Arial,sans-serif}
+      .type{font-family:Consolas,'Liberation Mono',monospace;font-weight:700}
+      .label{font-size:16px;font-weight:600;fill:#f4fafb}
+      .train{stroke-dasharray:2 98;stroke-width:7;stroke:#fff}
+      @media(prefers-reduced-motion:no-preference){
+        .train{animation:travel 9s linear infinite}
+        .violet{animation-duration:12s;animation-delay:-7s}
+        .orange{animation-duration:8s;animation-delay:-2s}
+        @keyframes travel{to{stroke-dashoffset:-100}}
+      }
+    </style>
+    <path id="a" pathLength="100" d="M595 259 689 165 Q698 156 711 156 H770 Q782 156 791 147 L878 60 Q887 51 899 51 H1020 Q1033 51 1042 42 L1100 -16"/>
+    <path id="b" pathLength="100" d="M645 -20 735 70 Q744 79 756 79 H837 Q850 79 859 88 L942 171 Q952 181 965 181 H1100"/>
+    <path id="c" pathLength="100" d="M734 265 781 218 Q790 209 804 209 H827 Q840 209 849 200 L919 130 Q928 121 941 121 H989 Q1002 121 1011 112 L1095 28"/>
+    <g id="stop"><circle r="7.1" fill="#081b29" stroke="#081b29" stroke-width="2"/><circle r="4.7" fill="#eafbf6"/></g>
+    <g id="hub"><circle r="14" fill="#0c2130"/><circle r="10" fill="#0c2130" stroke="white" stroke-width="5"/></g>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1080" height="246" fill="url(#sky)"/>
+    <g mask="url(#right)">
+      <rect width="1080" height="246" fill="url(#grid)"/>
+      <g stroke="#638f9e" stroke-width="1.5" opacity=".27" fill="none">
+        <path d="M470 247 623 94 H702 L804 -8 M553 -12 674 109 H743 L892 258 M637 251 H936 L997 190 H1092 M776 -10 813 27 H967 L1010 -16 M932 258 V190 L1066 56 H1100 M690 -9 859 160 H953 L1047 254 M480 237 H575 L707 105 H803 L942 -34 M771 259 811 219 H879 L956 142 H1093"/>
+        <path opacity=".5" d="M501 212 H634 L745 101 H905 L1021 -15 M779 -24 L892 89 H991 L1095 193 M671 242 L743 170 H844 L917 243 M840 -2 L1039 197 H1099 M662 6 L802 146 H904 L1064 -14"/>
+      </g>
+    </g>
+    <g fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="7">
+      <use href="#a" stroke="#5dead0"/><use href="#b" stroke="#ae9aff"/><use href="#c" stroke="#ffae68"/>
+      <use href="#a" class="train"/><use href="#b" class="train violet"/><use href="#c" class="train orange"/>
+    </g>
+    <use href="#stop" x="658" y="196"/><use href="#stop" x="757" y="156"/>
+    <use href="#stop" x="1005" y="51"/><use href="#stop" x="991" y="181"/>
+    <use href="#stop" x="706" y="41"/><use href="#stop" x="850" y="199"/>
+    <use href="#stop" x="1046" y="77"/><use href="#hub" x="854" y="84"/><use href="#hub" x="910" y="139"/>
+    <g transform="translate(778 79)">
+      <circle r="25" fill="#b8a9ff" stroke="#0d2331" stroke-width="5"/>
+      <path fill="#121f37" transform="rotate(38)" d="M-2 5 -2 -2 -13 3 -13 -1 -3 -8 -2 -13 Q0 -18 2 -13 L3 -8 13 -1 13 3 2 -2 2 5 6 10 6 12 0 10 -6 12 -6 10Z"/>
+      <text class="label" text-anchor="middle" y="44">APIx</text>
+    </g>
+    <g transform="translate(932 51)">
+      <circle r="25" fill="#62e8c8" stroke="#0d2331" stroke-width="5"/>
+      <path d="M-8 8C-18 -12 2 -7 12 -14C12 -1 11 13 -6 10L6 -6Q-4 2 -8 8Z" fill="#0d2830"/>
+      <path stroke="#0d2830" stroke-width="2.6" d="M-13 14 -6 7"/>
+      <text class="label" text-anchor="middle" y="44">PEcAn</text>
+    </g>
+    <g transform="translate(803 209)">
+      <circle r="25" fill="#ffb779" stroke="#0d2331" stroke-width="5"/>
+      <path fill="#14283b" d="M-10 -8Q-10 -12 -6 -12H6Q10 -12 10 -8V9H8V12H4V9H-4V12H-8V9H-10Z"/>
+      <rect x="-7.5" y="-7" width="15" height="7.5" fill="#ffb779" rx="1.5"/>
+      <circle cx="-5.6" cy="5" r="1.6" fill="#ffb779"/><circle cx="5.6" cy="5" r="1.6" fill="#ffb779"/>
+      <text class="label" x="-35" y="6" text-anchor="end">CityBus</text>
+    </g>
+    <g transform="translate(48 0)">
+      <g stroke="#62e8c8" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M0 49 7 56 0 63 M12 64H23"/>
+      </g>
+      <text x="38" y="63" class="type" font-size="19" fill="#72ead2" letter-spacing="2.6">BACKEND DEVELOPER</text>
+      <text x="-3" y="139" font-size="62" font-weight="700" letter-spacing="-2.3" fill="#f7fbff">Om Shripad Kapale</text>
+      <text y="192" font-size="26" font-weight="500" fill="#cbdfec">Google Summer of Code 2026 · PEcAn</text>
+    </g>
+  </g>
+</svg>

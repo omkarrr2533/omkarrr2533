@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="286" viewBox="0 0 640 286" role="img" aria-labelledby="title">
+  <title id="title">Om Shripad Kapale · Backend developer · Google Summer of Code 2026 at PEcAn</title>
+  <defs>
+    <linearGradient id="back" x2="1" y2=".3"><stop stop-color="#091a29"/><stop offset="1" stop-color="#0e303d"/></linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#9adace" opacity=".12"/></pattern>
+    <clipPath id="frame"><rect width="640" height="286" rx="24"/></clipPath>
+    <style>
+      text {font-family:'Segoe UI',Arial,sans-serif}
+      @media(prefers-reduced-motion:no-preference) {
+        #traveler{animation:travel 9s linear infinite}
+        @keyframes travel{to{stroke-dashoffset:-100}}
+      }
+    </style>
+    <path id="line" pathLength="100" d="M-8 231H196Q208 231 216 239L243 266Q251 274 263 274H370Q382 274 390 266L419 237Q427 229 439 229H650"/>
+    <g id="stop"><circle r="11" fill="#0c2130" stroke="#f7fbff" stroke-width="5"/></g>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="640" height="286" fill="url(#back)"/><rect width="640" height="286" fill="url(#dots)"/>
+    <g text-anchor="middle">
+      <text x="320" y="54" style="font-family:Consolas,monospace" font-weight="700" font-size="24" fill="#72ead2" letter-spacing="3">BACKEND DEVELOPER</text>
+      <text x="320" y="128" font-size="60" font-weight="700" fill="#f7fbff" letter-spacing="-2">Om Shripad Kapale</text>
+      <text x="320" y="178" font-size="28" fill="#cde2ef">Google Summer of Code 2026 · PEcAn</text>
+    </g>
+    <g fill="none" stroke-width="8" stroke-linecap="round">
+      <path d="M-15 292 55 222Q64 213 77 213H260Q272 213 281 222L364 305" stroke="#ad9aff"/>
+      <path d="M322 305 400 227Q409 218 421 218H524Q536 218 545 227L615 297" stroke="#ffae68"/>
+      <use href="#line" stroke="#5dead0"/>
+      <use href="#line" id="traveler" stroke="#fff" stroke-dasharray="2 98"/>
+    </g>
+    <use href="#stop" x="46" y="231"/><use href="#stop" x="166" y="213"/><use href="#stop" x="333" y="274"/><use href="#stop" x="547" y="229"/>
+  </g>
+</svg>
