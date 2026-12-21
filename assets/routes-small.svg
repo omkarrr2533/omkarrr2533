@@ -9,6 +9,8 @@
       @media(prefers-reduced-motion:no-preference) {
         #traveler{animation:travel 9s linear infinite}
         @keyframes travel{to{stroke-dashoffset:-100}}
+      use[href="#stop"]{animation:blink 3s ease-in-out infinite}
+      @keyframes blink{50%{opacity:.45}}
       }
     </style>
     <path id="line" pathLength="100" d="M-8 231H196Q208 231 216 239L243 266Q251 274 263 274H370Q382 274 390 266L419 237Q427 229 439 229H650"/>
@@ -25,7 +27,7 @@
       <path d="M-15 292 55 222Q64 213 77 213H260Q272 213 281 222L364 305" stroke="#ad9aff"/>
       <path d="M322 305 400 227Q409 218 421 218H524Q536 218 545 227L615 297" stroke="#ffae68"/>
       <use href="#line" stroke="#5dead0"/>
-      <use href="#line" id="traveler" stroke="#fff" stroke-dasharray="2 98"/>
+      <use href="#line" id="traveler" stroke="#fff" stroke-dasharray="8 92"/>
     </g>
     <use href="#stop" x="46" y="231"/><use href="#stop" x="166" y="213"/><use href="#stop" x="333" y="274"/><use href="#stop" x="547" y="229"/>
   </g>
