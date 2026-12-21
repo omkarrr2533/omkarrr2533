@@ -1,0 +1,16 @@
+name: Daily README refresh
+on: {schedule: [{cron: '30 1 * * *'}], workflow_dispatch: {}, push: {branches: [profile/motion-and-logos], paths: [.github/workflows/daily-readme.yml]}}
+permissions: {contents: write}
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Toggle invisible README marker
+        run: |
+            python -c 'from pathlib import Path; p=Path("README.md"); s=p.read_text(encoding="utf-8"); a="<!-- daily-readme-refresh -->"; b="<!-- daily-readme-refresh  -->"; p.write_text(s.replace(a,b,1) if a in s else s.replace(b,a,1) if b in s else s.rstrip("\n")+"\n\n"+a+"\n",encoding="utf-8")'
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git add README.md
+            git commit -m 'Refresh README marker'
+            git push
