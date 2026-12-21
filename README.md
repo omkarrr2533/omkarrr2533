@@ -2,6 +2,8 @@
   <source media="(max-width: 600px)" srcset="./assets/routes-small.svg">
   <img src="./assets/routes.svg" width="100%" alt="Om Shripad Kapale · Backend developer · Google Summer of Code 2026 at PEcAn">
 </picture>
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=20&amp;duration=3000&amp;pause=1000&amp;color=5BE2D1&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=Python+%2B+FastAPI+%7C+Java+%2B+Spring+Boot;Open+source+%7C+GSoC+2026;From+transit+routes+to+ecological+models" alt="Python and FastAPI, Java and Spring Boot, open source, and GSoC 2026" /></p>
+<p align="center"><img src="https://skillicons.dev/icons?i=python,fastapi,java,spring,postgres,docker,git,github&amp;theme=dark" alt="Python, FastAPI, Java, Spring, PostgreSQL, Docker, Git and GitHub" /></p>
 
 <p align="center">
   <a href="https://omkar2533.netlify.app/"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
@@ -64,3 +66,5 @@ For Smart India Hackathon 2026, I built an [index engine](https://github.com/omk
 [Python generator](./.github/refresh.py) · [Weekly refresh](./.github/workflows/trophies.yml)
 
 </details>
+
+<!-- daily-readme-refresh  -->

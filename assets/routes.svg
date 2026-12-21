@@ -17,12 +17,14 @@
       text{font-family:'Segoe UI',Arial,sans-serif}
       .type{font-family:Consolas,'Liberation Mono',monospace;font-weight:700}
       .label{font-size:16px;font-weight:600;fill:#f4fafb}
-      .train{stroke-dasharray:2 98;stroke-width:7;stroke:#fff}
+      .train{stroke-dasharray:5 15;stroke-width:7;stroke:#fff}
       @media(prefers-reduced-motion:no-preference){
         .train{animation:travel 9s linear infinite}
         .violet{animation-duration:12s;animation-delay:-7s}
         .orange{animation-duration:8s;animation-delay:-2s}
         @keyframes travel{to{stroke-dashoffset:-100}}
+      g[transform] > circle:first-child{transform-box:fill-box;transform-origin:center;animation:halo 2.8s ease-in-out infinite}
+      @keyframes halo{50%{transform:scale(1.22);opacity:.65}}
       }
     </style>
     <path id="a" pathLength="100" d="M595 259 689 165 Q698 156 711 156 H770 Q782 156 791 147 L878 60 Q887 51 899 51 H1020 Q1033 51 1042 42 L1100 -16"/>
