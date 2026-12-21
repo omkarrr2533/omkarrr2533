@@ -1,0 +1,41 @@
+name: Refresh profile trophies
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 3 * * 1"
+  push:
+    branches: [main]
+    paths:
+      - '.github/refresh.py'
+      - '.github/workflows/trophies.yml'
+
+permissions:
+  contents: write
+  issues: read
+  pull-requests: read
+
+concurrency:
+  group: profile-trophies
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'omkarrr2533/omkarrr2533' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Read public GitHub totals and render both sizes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/refresh.py
+      - name: Save changed trophies
+        run: |
+          git add -- assets/trophies.svg assets/trophies-small.svg
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m "Refresh GitHub trophies"
+            git push origin HEAD:main
+          fi
