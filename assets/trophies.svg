@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="202" viewBox="0 0 1000 202" role="img" aria-labelledby="totals" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle">
+  <title id="totals">Merged PRs 89, External merges 33, PRs reviewed 5, CityBus stars 109</title>
+  <g transform="translate(0 0)">
+    <defs>
+      <linearGradient id="gold0" x1="0" y1="0" x2=".85" y2="1">
+        <stop stop-color="#fdecc6"/><stop offset=".38" stop-color="#ffdd8a"/><stop offset="1" stop-color="#df8c26"/>
+      </linearGradient>
+      <radialGradient id="glow0">
+        <stop stop-color="#ffdd8a" stop-opacity=".15"/><stop offset="1" stop-color="#ffdd8a" stop-opacity="0"/>
+      </radialGradient>
+    </defs>
+    <rect x="5" y="5" width="240" height="192" rx="18" fill="#0c2131"/>
+    <g transform="translate(125 55)">
+      <circle cy="11" r="60" fill="url(#glow0)"/>
+      <g fill="#ffdd8a">
+        <path d="M-56 -24l2 6 6 2-6 2-2 6-2-6-6-2 6-2zM50 4l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/>
+        <circle cx="58" cy="-17" r="2"/><circle cx="-48" cy="12" r="1.8"/>
+        <path opacity=".65" d="M-30 31Q-46 30-51 19Q-39 18-30 31M-24 38Q-39 43-45 33Q-33 30-24 38M30 31Q46 30 51 19Q39 18 30 31M24 38Q39 43 45 33Q33 30 24 38"/>
+      </g>
+      <path d="M-21 -21H-39Q-39 6-17 8 M21 -21H39Q39 6 17 8" stroke="#ffdd8a" fill="none" stroke-linejoin="round" stroke-width="5"/>
+      <path d="M-5 12H5V24Q5 30 16 30V35H-16V30Q-5 30-5 24Z" fill="#df8c26"/>
+      <path d="M-27 -28H27C26 4 16 19 0 19S-26 4-27 -28Z" fill="url(#gold0)"/>
+      <rect x="-30" y="-31" width="60" height="6" rx="3" fill="#fdecc6"/>
+      <path d="M-20 -20Q-19 -3-13 4" stroke="#fdecc6" opacity=".65" stroke-linecap="round" stroke-width="3" fill="none"/>
+      <rect x="-18" y="30" width="36" height="5" rx="2" fill="#ffdd8a"/>
+      <rect x="-23" y="36" width="46" height="7" rx="2.5" fill="#df8c26"/>
+      <g transform="translate(0 -6) scale(.84)" stroke="#0b2331" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.3" fill="none"><path d="M-7 -8V0Q-7 7 0 7H6M6 -6V7"/><circle cx="-7" cy="-8" r="3"/><circle cx="6" cy="-7" r="3"/><circle cx="6" cy="7" r="3"/></g>
+    </g>
+    <text x="125" y="142" fill="#f7fbff" font-weight="700" font-size="40">89</text>
+    <text x="125" y="174" font-size="21" font-weight="600" fill="#ffdd8a">Merged PRs</text>
+  </g>
+  <g transform="translate(250 0)">
+    <defs>
+      <linearGradient id="gold1" x1="0" y1="0" x2=".85" y2="1">
+        <stop stop-color="#c1fff1"/><stop offset=".38" stop-color="#68efd2"/><stop offset="1" stop-color="#129b89"/>
+      </linearGradient>
+      <radialGradient id="glow1">
+        <stop stop-color="#68efd2" stop-opacity=".15"/><stop offset="1" stop-color="#68efd2" stop-opacity="0"/>
+      </radialGradient>
+    </defs>
+    <rect x="5" y="5" width="240" height="192" rx="18" fill="#0c2131"/>
+    <g transform="translate(125 55)">
+      <circle cy="11" r="60" fill="url(#glow1)"/>
+      <g fill="#68efd2">
+        <path d="M-56 -24l2 6 6 2-6 2-2 6-2-6-6-2 6-2zM50 4l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/>
+        <circle cx="58" cy="-17" r="2"/><circle cx="-48" cy="12" r="1.8"/>
+        <path opacity=".65" d="M-30 31Q-46 30-51 19Q-39 18-30 31M-24 38Q-39 43-45 33Q-33 30-24 38M30 31Q46 30 51 19Q39 18 30 31M24 38Q39 43 45 33Q33 30 24 38"/>
+      </g>
+      <path d="M-21 -21H-39Q-39 6-17 8 M21 -21H39Q39 6 17 8" stroke="#68efd2" fill="none" stroke-linejoin="round" stroke-width="5"/>
+      <path d="M-5 12H5V24Q5 30 16 30V35H-16V30Q-5 30-5 24Z" fill="#129b89"/>
+      <path d="M-27 -28H27C26 4 16 19 0 19S-26 4-27 -28Z" fill="url(#gold1)"/>
+      <rect x="-30" y="-31" width="60" height="6" rx="3" fill="#c1fff1"/>
+      <path d="M-20 -20Q-19 -3-13 4" stroke="#c1fff1" opacity=".65" stroke-linecap="round" stroke-width="3" fill="none"/>
+      <rect x="-18" y="30" width="36" height="5" rx="2" fill="#68efd2"/>
+      <rect x="-23" y="36" width="46" height="7" rx="2.5" fill="#129b89"/>
+      <g transform="translate(0 -6) scale(.84)" stroke="#0b2331" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.3" fill="none"><path d="M-8 -8V8M-8 2Q7 2 7 -7M1 -3 7 -9 12 -3"/><circle cx="-8" cy="-8" r="3"/><circle cx="-8" cy="8" r="3"/></g>
+    </g>
+    <text x="125" y="142" fill="#f7fbff" font-weight="700" font-size="40">33</text>
+    <text x="125" y="174" font-size="21" font-weight="600" fill="#68efd2">External merges</text>
+  </g>
+  <g transform="translate(500 0)">
+    <defs>
+      <linearGradient id="gold2" x1="0" y1="0" x2=".85" y2="1">
+        <stop stop-color="#e6dbff"/><stop offset=".38" stop-color="#c3b1ff"/><stop offset="1" stop-color="#8861d5"/>
+      </linearGradient>
+      <radialGradient id="glow2">
+        <stop stop-color="#c3b1ff" stop-opacity=".15"/><stop offset="1" stop-color="#c3b1ff" stop-opacity="0"/>
+      </radialGradient>
+    </defs>
+    <rect x="5" y="5" width="240" height="192" rx="18" fill="#0c2131"/>
+    <g transform="translate(125 55)">
+      <circle cy="11" r="60" fill="url(#glow2)"/>
+      <g fill="#c3b1ff">
+        <path d="M-56 -24l2 6 6 2-6 2-2 6-2-6-6-2 6-2zM50 4l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/>
+        <circle cx="58" cy="-17" r="2"/><circle cx="-48" cy="12" r="1.8"/>
+        <path opacity=".65" d="M-30 31Q-46 30-51 19Q-39 18-30 31M-24 38Q-39 43-45 33Q-33 30-24 38M30 31Q46 30 51 19Q39 18 30 31M24 38Q39 43 45 33Q33 30 24 38"/>
+      </g>
+      <path d="M-21 -21H-39Q-39 6-17 8 M21 -21H39Q39 6 17 8" stroke="#c3b1ff" fill="none" stroke-linejoin="round" stroke-width="5"/>
+      <path d="M-5 12H5V24Q5 30 16 30V35H-16V30Q-5 30-5 24Z" fill="#8861d5"/>
+      <path d="M-27 -28H27C26 4 16 19 0 19S-26 4-27 -28Z" fill="url(#gold2)"/>
+      <rect x="-30" y="-31" width="60" height="6" rx="3" fill="#e6dbff"/>
+      <path d="M-20 -20Q-19 -3-13 4" stroke="#e6dbff" opacity=".65" stroke-linecap="round" stroke-width="3" fill="none"/>
+      <rect x="-18" y="30" width="36" height="5" rx="2" fill="#c3b1ff"/>
+      <rect x="-23" y="36" width="46" height="7" rx="2.5" fill="#8861d5"/>
+      <g transform="translate(0 -6) scale(.84)" stroke="#0b2331" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.3" fill="none"><path d="M-10 0 -3 7 10 -7" stroke-width="4.7"/></g>
+    </g>
+    <text x="125" y="142" fill="#f7fbff" font-weight="700" font-size="40">5</text>
+    <text x="125" y="174" font-size="21" font-weight="600" fill="#c3b1ff">PRs reviewed</text>
+  </g>
+  <g transform="translate(750 0)">
+    <defs>
+      <linearGradient id="gold3" x1="0" y1="0" x2=".85" y2="1">
+        <stop stop-color="#ffe1cf"/><stop offset=".38" stop-color="#ffac8c"/><stop offset="1" stop-color="#db6847"/>
+      </linearGradient>
+      <radialGradient id="glow3">
+        <stop stop-color="#ffac8c" stop-opacity=".15"/><stop offset="1" stop-color="#ffac8c" stop-opacity="0"/>
+      </radialGradient>
+    </defs>
+    <rect x="5" y="5" width="240" height="192" rx="18" fill="#0c2131"/>
+    <g transform="translate(125 55)">
+      <circle cy="11" r="60" fill="url(#glow3)"/>
+      <g fill="#ffac8c">
+        <path d="M-56 -24l2 6 6 2-6 2-2 6-2-6-6-2 6-2zM50 4l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/>
+        <circle cx="58" cy="-17" r="2"/><circle cx="-48" cy="12" r="1.8"/>
+        <path opacity=".65" d="M-30 31Q-46 30-51 19Q-39 18-30 31M-24 38Q-39 43-45 33Q-33 30-24 38M30 31Q46 30 51 19Q39 18 30 31M24 38Q39 43 45 33Q33 30 24 38"/>
+      </g>
+      <path d="M-21 -21H-39Q-39 6-17 8 M21 -21H39Q39 6 17 8" stroke="#ffac8c" fill="none" stroke-linejoin="round" stroke-width="5"/>
+      <path d="M-5 12H5V24Q5 30 16 30V35H-16V30Q-5 30-5 24Z" fill="#db6847"/>
+      <path d="M-27 -28H27C26 4 16 19 0 19S-26 4-27 -28Z" fill="url(#gold3)"/>
+      <rect x="-30" y="-31" width="60" height="6" rx="3" fill="#ffe1cf"/>
+      <path d="M-20 -20Q-19 -3-13 4" stroke="#ffe1cf" opacity=".65" stroke-linecap="round" stroke-width="3" fill="none"/>
+      <rect x="-18" y="30" width="36" height="5" rx="2" fill="#ffac8c"/>
+      <rect x="-23" y="36" width="46" height="7" rx="2.5" fill="#db6847"/>
+      <g transform="translate(0 -6) scale(.84)" stroke="#0b2331" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.3" fill="none"><path d="M0 -12 3.5 -4 12 -3 5 3 7 11 0 7 -7 11 -5 3 -12 -3 -3.5 -4Z" fill="#0b2331" stroke-width="1.4"/></g>
+    </g>
+    <text x="125" y="142" fill="#f7fbff" font-weight="700" font-size="40">109</text>
+    <text x="125" y="174" font-size="21" font-weight="600" fill="#ffac8c">CityBus stars</text>
+  </g>
+</svg>
