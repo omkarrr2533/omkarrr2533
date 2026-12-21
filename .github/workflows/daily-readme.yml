@@ -1,6 +1,6 @@
 name: Daily README refresh
 # 01:30 UTC = 07:00 IST; scheduled runs may be delayed.
-on: {schedule: [{cron: '30 1 * * *'}], workflow_dispatch: {}, push: {branches: [profile/motion-and-logos], paths: [.github/workflows/daily-readme.yml]}}
+on: {schedule: [{cron: '30 1 * * *'}], workflow_dispatch: {}}
 permissions: {contents: write}
 jobs:
   refresh:
