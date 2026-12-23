@@ -30,7 +30,7 @@ I completed a 350-hour project to make this workflow easier to test. I changed t
 
 Drivers share GPS updates over [WebSockets](https://github.com/omkarrr2533/Complete-Bus-Tracking-System-Web-Application-/blob/main/citybus/tracking.py). My [journey planner](https://github.com/omkarrr2533/Complete-Bus-Tracking-System-Web-Application-/blob/main/citybus/planner.py) uses Dijkstra’s algorithm to compare riding, walking and waiting times. On the sample network, a trip from **API Corner to Sutgirni Chowk** switches buses at Seven Hills Signal.
 
-`Python` `FastAPI` `SQLAlchemy` `WebSockets`
+`Python` `FastAPI` `SQLAlchemy` `WebSockets` 
 
 ### [APIx](https://github.com/omkarrr2533/APIx) · Airfare price index for India
 
