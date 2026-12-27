@@ -24,7 +24,7 @@ I completed a 350-hour project to make this workflow easier to test. I changed t
 
 **[Read my final report ↗](https://dev.to/omkarrr2533/the-summer-i-deleted-700-lines-and-called-it-my-best-work-1llh)** &nbsp; · &nbsp; [All my merged PEcAn PRs](https://github.com/PecanProject/pecan/pulls?q=is%3Apr+is%3Amerged+author%3Aomkarrr2533)
 
-## Projects
+## Projects.
 
 ### [CityBus Tracker](https://github.com/omkarrr2533/Complete-Bus-Tracking-System-Web-Application-) · Aurangabad
 
